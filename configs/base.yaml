@@ -1,0 +1,64 @@
+﻿project:
+  name: aurora_ai
+  seed: 42
+
+data:
+  wiki_extracted_dir: data/extracted
+  train_ratio: 0.8
+  val_ratio: 0.1
+  anonymize: false
+  wiki_max_files: 0
+  wiki_min_sentence_chars: 12
+  wiki_sentence_window: 1
+  wiki_sentence_stride: 1
+  weak_label_neutral_if_no_keyword: false
+  weak_label_tie_breaker: hash
+  weak_label_min_diff_for_polar: 1
+  weak_label_neutral_intensity: 2.0
+  weak_label_emotion_base_intensity: 3.0
+  weak_label_exclamation_boost: 1.0
+  max_train_samples_per_epoch: 96000
+  max_val_samples: 8000
+  max_test_samples: 20000
+
+model:
+  encoder_name: bert-base-chinese
+  max_length: 192
+  num_labels: 3
+  dropout: 0.2
+
+training:
+  device: auto
+  batch_size: 16
+  num_workers: 2
+  log_every_steps: 500
+  max_steps_per_epoch: 4000
+  eval_every_steps: 1000
+  eval_patience: 2
+  min_delta: 0.002
+  sanity_sample_size: 200
+  epochs: 4
+  learning_rate: 0.00002
+  weight_decay: 0.01
+  early_stopping_patience: 2
+  fp16: true
+
+optimization:
+  enabled: true
+  trials: 6
+  search_space:
+    learning_rate: [0.00001, 0.00003]
+    dropout: [0.1, 0.4]
+    weight_decay: [0.0, 0.1]
+
+paths:
+  checkpoint_dir: artifacts/checkpoints
+  report_dir: artifacts/reports
+
+api:
+  host: 127.0.0.1
+  port: 8000
+
+inference:
+  max_history_turns: 4
+  fallback_mode: empathy_template

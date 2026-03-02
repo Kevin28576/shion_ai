@@ -1,0 +1,300 @@
+{"id": 1, "text": "該片為索尼影視娛樂经三星影業負責發行，2016年11月11日全球同步上映", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255421", "sent_idx": 4}
+{"id": 2, "text": "倒叙镜头轉到比利跟施洛姆解釋自己參軍的理由，他的姐姐凯瑟琳（克里斯汀·斯图尔特 饰）遭遇车祸受到重傷，其未婚夫卻在醫院就抛弃了她，比利因此憤而砸毀對方的車，後來法庭判其社會服務令，發配充軍", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255421", "sent_idx": 10}
+{"id": 3, "text": "艾伯特幫B班推銷電影合同的工作不斷碰壁，比利和戴姆中士（加内特·赫德兰 饰）因此再度会见有意願投资這部电影的達拉斯队老板诺姆·奥格尔斯比（史蒂夫·马丁 饰）", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255421", "sent_idx": 26}
+{"id": 4, "text": "《貧民百萬富翁》的奧斯卡得主編劇受聘來為2014年小說《半場無戰事》改編成電影，但最終拍攝的版本是由新手編劇尚-克里斯托夫·卡斯特里所編寫", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255421", "sent_idx": 42}
+{"id": 5, "text": "採此新技術拍攝的電影格式尚未有正式名稱，索尼暫稱「身歷數位」（Immersive Digital），在臺灣則稱「未來3D」", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255421", "sent_idx": 60}
+{"id": 6, "text": "三星影業排於2016年11月11日在美國有限上映，2016年11月18日才會廣泛發行", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255421", "sent_idx": 62}
+{"id": 7, "text": "後來李安認為比利就像-{zh-cn:少年派", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255421", "sent_idx": 65}
+{"id": 8, "text": "}-·路克甚至表示「還在抖」（shaking）、「看呆了」（stunned）", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255421", "sent_idx": 74}
+{"id": 9, "text": "Metacritic得分53（滿分100），評價好壞各半參雜", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255421", "sent_idx": 81}
+{"id": 10, "text": "一周后該片開始在一千一百七十六間戲院廣泛放映但在首映當天僅獲得35萬美元的票房，最终在美国本土仅有173万美元左右票房，使得《比利·林恩的中場戰事》被認為是三星影業繼去年的《走鋼索的人》後另一部票房失利的電影", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255421", "sent_idx": 87}
+{"id": 11, "text": "“安息日战争”还牵涉到公司在安息日提供公共交通以及出售农产品", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255422", "sent_idx": 7}
+{"id": 12, "text": "1950年夏天，示威活动加剧，中心迁到了现在的安息日广场", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255422", "sent_idx": 13}
+{"id": 13, "text": "他们反对犹太复国主义，拒绝世俗主义国家的权威", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255422", "sent_idx": 15}
+{"id": 14, "text": "示威者挤满了街道，迫使车辆慢慢穿过拥挤的人群", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255422", "sent_idx": 17}
+{"id": 15, "text": "Word2vec為托馬斯·米科洛夫（Tomas Mikolov）在Google帶領的研究團隊創造", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255424", "sent_idx": 7}
+{"id": 16, "text": "CBOW把一個詞從詞窗剔除", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255424", "sent_idx": 10}
+{"id": 17, "text": "該延伸稱為paragraph2vec或doc2vec，並且用C、Python和 Java/Scala實做成工具（參考下方）", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255424", "sent_idx": 15}
+{"id": 18, "text": "對word2vec框架為何做词嵌入如此成功知之甚少，約阿夫·哥德堡（Yoav Goldberg）和歐莫·列維（Omer Levy）指出word2vec的功能導致相似文本擁有相似的嵌入（用余弦相似性計算）並且和約翰·魯伯特·弗斯的有關", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5255424", "sent_idx": 18}
+{"id": 19, "text": "這一地區原本書農村地區，在1868年火車開通之後開始得到發展", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255448", "sent_idx": 1}
+{"id": 20, "text": "西漢普斯特德（West Hampstead）是倫敦的一個地區，位於倫敦西北部的康登倫敦自治市", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255462", "sent_idx": 0}
+{"id": 21, "text": "《空白》（）是日本二人组合柚子的第3张单曲", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255464", "sent_idx": 0}
+{"id": 22, "text": "在見到白皇后（安·海瑟薇 飾）、白兔、雙胞胎、睡鼠、三月兔、貝亞和咧嘴貓等人後，愛麗絲得知她的好友瘋狂帽客（強尼·戴普 飾）由於堅信他失蹤的家人仍活在世間，已患上重病且面臨死亡", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255477", "sent_idx": 8}
+{"id": 23, "text": "此外還聘請了著名的電影美術指導丹·漢納來協助設計本片中的奇幻世界", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255477", "sent_idx": 20}
+{"id": 24, "text": "現時城鎮區主要由百老匯商場構成，這個有蓋的購物中心於1984年建設完畢", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255487", "sent_idx": 26}
+{"id": 25, "text": "但之後由於百老匯商場出售，該計畫未能實行", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255487", "sent_idx": 30}
+{"id": 26, "text": "文化性活動還包括由西德加普交響樂團在湯利文法學校的大堂中定期舉辦的音樂會", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255487", "sent_idx": 34}
+{"id": 27, "text": "德利尔山(Mons Delisle)是月球上位于雨海边缘德利尔环形山附近的一座山丘", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255497", "sent_idx": 0}
+{"id": 28, "text": "武兴陷落于前，白马破亡于后，其余的部族首领是山野草寇，路途阻隔不敢前进，这就是做盼望的援兵不可依仗", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255507", "sent_idx": 12}
+{"id": 29, "text": "再看亲戚，害怕诛戮，贪慕虚荣，追求小利，这是百姓的常情", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255507", "sent_idx": 13}
+{"id": 30, "text": "当时谯王宇文俭为益州总管，汉王宇文赞为益州刺史", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255507", "sent_idx": 31}
+{"id": 31, "text": "城厢站所在的成都国际铁路港，是蓉欧快铁成都端的起点", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255516", "sent_idx": 1}
+{"id": 32, "text": "成都铁路集装箱中心站是亚洲规模最大的铁路集装箱中心站，有5束共计10条装卸线，龙门吊单台最大起重量达40吨，仅需1人操作，5分钟左右就可完成一个集装箱吊装", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255516", "sent_idx": 5}
+{"id": 33, "text": "远期货物吞能力250万标箱、运力2626万吨，每日开行集装箱班列33对以上", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255516", "sent_idx": 7}
+{"id": 34, "text": "剩下的月台于2016年9月8日开放", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255523", "sent_idx": 9}
+{"id": 35, "text": "現時的车站入口位于維西街、面对格林尼治街、临近世界貿易中心七號大樓", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255523", "sent_idx": 12}
+{"id": 36, "text": "然而原哈德孙和曼哈顿铁路的客流在跨越哈德遜河的汽车桥隧建成后便开始不断减少，由1.13亿人次减少至1958年的2600万", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255523", "sent_idx": 22}
+{"id": 37, "text": "1950年代后期，纽新港务局计划在曼哈顿下城的东河旁修建世界贸易中心", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255523", "sent_idx": 24}
+{"id": 38, "text": "在收购了哈德孙和曼哈顿铁路的同时，纽新港务局同时收购了被是为过时的原哈德孙总站及其周围建筑，同时同意将世界贸易中心的选址改为靠近新泽西州的一侧以换取新泽西州对新建双子塔的支持", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5255523", "sent_idx": 27}
+{"id": 39, "text": "新站的造价为当时的3500万美元", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255523", "sent_idx": 35}
+{"id": 40, "text": "灯泡线上更大的站台使其能够容纳10节编组的列车，远高于原先仅能容纳6编组列车的舊站", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255523", "sent_idx": 38}
+{"id": 41, "text": "车站开放后，站台和站厅間设有9部高速电梯连接", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255523", "sent_idx": 40}
+{"id": 42, "text": "新的世界贸易中心纽新捷运车站有霍博肯－世界贸易中心线和纽瓦克－世界贸易中心线经过，而车站和世界贸易中心之间则通过地下行人通道和连接", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255523", "sent_idx": 41}
+{"id": 43, "text": "该出口由卡拉特拉瓦设计，位于維西街，靠近世界貿易中心七號大樓", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255523", "sent_idx": 74}
+{"id": 44, "text": "它位于近月面的雨海，蜿蜒在德利尔陨石坑和其所得名的丢番图陨石坑之间，总长度约140公里", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255527", "sent_idx": 1}
+{"id": 45, "text": "以色列列王街（）是耶路撒冷中北部格烏拉社区的一条东西走向的街道", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255531", "sent_idx": 0}
+{"id": 46, "text": "1855年，路德宗传教士约翰·路德维希·施内勒尔购买这块土地", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255531", "sent_idx": 6}
+{"id": 47, "text": "涉事飞机于1993年出厂并交由汉莎航空运营", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255544", "sent_idx": 15}
+{"id": 48, "text": "经理是个基督徒名叫邓恩，据信是但支派的后代", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255554", "sent_idx": 8}
+{"id": 49, "text": "1855年，芬恩雇用犹太工人在此建造房屋和蓄水池", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255554", "sent_idx": 9}
+{"id": 50, "text": "希列街（, \"Rehov Hillel\"）是耶路撒冷中心的一条街道，连接乔治王街与小本西拉街和玛米拉社区，平行于本耶胡达街", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255578", "sent_idx": 0}
+{"id": 51, "text": "後來黃美廉全家移民美國，她也在美國求學，先在殘障中學求學，再到東洛杉磯學院，及加州州立大學洛杉磯分校，主修藝術", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255579", "sent_idx": 5}
+{"id": 52, "text": "定南赣联足球俱乐部，简称定南赣联，是一家位于中国江西省赣州市定南县的足球俱乐部，现参加中国足球甲级联赛", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255594", "sent_idx": 0}
+{"id": 53, "text": "2015年12月31日，黑龙江火山鸣泉足球俱乐部在哈尔滨正式成立并完成工商注册，成为黑龙江足球史上继哈尔滨兰格、哈尔滨协力、哈尔滨国力、哈尔滨毅腾之后的第五支职业足球俱乐部，也是第二支由本省企业控股的职业足球俱乐部", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255594", "sent_idx": 6}
+{"id": 54, "text": "2018年，黑龙江火山鸣泉首次征战中甲联赛并获得第七名", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255594", "sent_idx": 9}
+{"id": 55, "text": "2020年，受新冠疫情影响，中甲联赛采用赛会制比赛，球队在比赛期内球队状态不佳，最终通过击败保级赛对手而免于降级", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255594", "sent_idx": 11}
+{"id": 56, "text": "安徽力天足球俱乐部是位于安徽省安庆的一家中国足球俱乐部", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255600", "sent_idx": 0}
+{"id": 57, "text": "俱乐部最初创立于2014年8月25日，安徽省当地体育总局在安徽力天集团投资下建立了安徽力天足球俱乐部，并于9月3日在中国足球协会官方注册完毕", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255600", "sent_idx": 2}
+{"id": 58, "text": "現在除了风扇和吸塵器之外，戴森也開始生產烘手機等電器產品", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255602", "sent_idx": 4}
+{"id": 59, "text": "该建筑于2019年至2021年进行了修复工程", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255602", "sent_idx": 8}
+{"id": 60, "text": "圣占姆士发电厂随后于2022年3月4日正式修复竣工", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255602", "sent_idx": 10}
+{"id": 61, "text": "戴森设计、制造及销售家用电器，例如吸尘器、空气净化器、乾手器、无叶风扇、加热器、吹风机和电灯", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255602", "sent_idx": 12}
+{"id": 62, "text": "阿爾斯特旗出現在1264年，當時成為", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255614", "sent_idx": 3}
+{"id": 63, "text": "的中立旗幟包括了愛爾蘭四省旗，其中包括阿爾斯特旗", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255614", "sent_idx": 31}
+{"id": 64, "text": "2016年，繼英國投票表決脫離歐盟後，傾向留在歐盟的北愛爾蘭考慮發動繼1973年之後的第2次愛爾蘭統一公投", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255632", "sent_idx": 4}
+{"id": 65, "text": "2016年5月12日，ABC宣布續訂第2季", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255651", "sent_idx": 12}
+{"id": 66, "text": "ABC一直非常支持… 文章出來後，蓋爾文對自己發表的言論感到後悔並立即道歉，」她說，「我們都說這是沒有的事", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5255651", "sent_idx": 39}
+{"id": 67, "text": "大部分愛爾蘭聯合主義者有新教和英國背景，而大多數愛爾蘭民族主義者則有天主教背景，但也有例外", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255664", "sent_idx": 3}
+{"id": 68, "text": "）是北愛爾蘭的一位政治人物，他是民主統一黨的黨魁", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255678", "sent_idx": 1}
+{"id": 69, "text": "1934年，門牌潭發電所竣立發電，改名為「日月潭第一發電所」", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255712", "sent_idx": 5}
+{"id": 70, "text": "明潭抽蓄水力發電廠引水於水里壩，而水里壩則係利用水里溪河谷興建之一座壩高61公尺、壩頂長314公尺、壩頂標高375.5公尺、高水位標高373公尺、總容量為1,200萬立方公尺之混凝土重力壩，該壩所蓄成之鐮刀型人工湖泊又稱為「明潭水庫」", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255712", "sent_idx": 17}
+{"id": 71, "text": "此外，明潭發電廠所轄之鉅工分廠、水里機組、北山機組、濁水機組之遙控操作中心及行政中心亦設於明潭抽蓄電廠", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255712", "sent_idx": 24}
+{"id": 72, "text": "5月12日，羽黑、神風的第五戰隊由新加坡出航，此行動被2隻英潛水艦發現，通報英國海軍東洋艦隊，英國於是實行，由支援占領仰光的戰艦伊麗莎白女王號、黎賽留號為基幹的第61部隊奉命出擊", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255749", "sent_idx": 11}
+{"id": 73, "text": "16日、羽黑被第26驅逐隊的雷達捕捉到", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255749", "sent_idx": 14}
+{"id": 74, "text": "另外、羽黑因輸送任務而沒裝備魚雷，神風亦撤去了魚雷發射管", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255749", "sent_idx": 21}
+{"id": 75, "text": "神風於羽黑周邊旋回并展開煙幕，和發射照明彈的英驅逐艦隊交戰", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255749", "sent_idx": 22}
+{"id": 76, "text": "羽黑受第26驅逐隊集中攻擊著火，前部下沉，左舷傾斜20度，1小時交戰後，被魚雷2本命中而由前部起沈没", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255749", "sent_idx": 24}
+{"id": 77, "text": "神風退避至槟島補給後，返回戰場救助羽黑的生存者，17日撤退至新加坡", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255749", "sent_idx": 25}
+{"id": 78, "text": "植村吉明在1912年1月28日生於日本兵庫縣的一個小村莊中", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255763", "sent_idx": 8}
+{"id": 79, "text": "為了紀念實驗的成功，眾人推舉木村毅一之提案，決定在加速器下的水泥小屋的木製門上，由木村毅一用白色油漆留下此實驗成功的日期", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5255763", "sent_idx": 17}
+{"id": 80, "text": "1935年，仁科芳雄赴臺聽取荒勝文策對該次實驗結果的報告之後，便邀請荒勝團隊成員回到京都帝國大學", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255763", "sent_idx": 19}
+{"id": 81, "text": "在原子物理學相關研究之外，植村吉明在這段期間也曾進行應用物理學方面的研究", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255763", "sent_idx": 32}
+{"id": 82, "text": "另外，植村吉明也曾和木村毅一與山下佐明一起在1949年發表論文，介紹荒勝研究室的齒輪零件自動選擇裝置", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255763", "sent_idx": 36}
+{"id": 83, "text": "直到1970年，京大加速器被拆除重組，植村吉明再度負責京大加速器的改良，並於1973年5月晉升正教授", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255763", "sent_idx": 39}
+{"id": 84, "text": "他被所有認識他的人所喜愛，他富有責任感而且被他的老少朋友所信任」，並認為他的一生是「自我犧牲的人生」", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255763", "sent_idx": 44}
+{"id": 85, "text": "植村吉明的女婿森田恆雄以及孫女森田真理子等人也代表荒勝團隊的後代參與了物理文物廳開幕典禮", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255763", "sent_idx": 46}
+{"id": 86, "text": "森田真理子當天更特別穿著和服，並參與由許雲基主持的感恩祭典，一同上香祈福", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255763", "sent_idx": 47}
+{"id": 87, "text": "自2015年5月開始，他是羅斯、斯凱和洛哈伯選區選出的英國下議院議員", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255795", "sent_idx": 3}
+{"id": 88, "text": "阿蘭·布朗（Alan Brown，）是一位蘇格蘭民族黨的政治人物", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255799", "sent_idx": 0}
+{"id": 89, "text": "布朗出生並且一直生活在基爾馬諾克", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255799", "sent_idx": 2}
+{"id": 90, "text": "自2015年5月至2017年，他是寇特布里奇、克里斯頓和貝爾斯希爾選區選出的英國下議院議員", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255812", "sent_idx": 1}
+{"id": 91, "text": "2016年8月總統蔡英文以國家元首的身份，首度代表政府對於過去400年來各個政權對原住民族造成的壓迫與痛苦道歉，並宣布啟動「原住民族轉型正義」工程，成立「總統府原住民族歷史正義與轉型正義委員會」（簡稱「原轉會」），宣示挖掘歷史真相並檢討改善歧視性政策和法律", "weak_label": 0, "weak_intensity": 4.0, "gold_label": 0, "gold_intensity": 4.0, "article_id": "5255814", "sent_idx": 19}
+{"id": 92, "text": "2017年立法院通過《政黨法》，要求所有政黨申報財產，並限制必須在一定期間內參與選舉，否則將廢止備案", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 38}
+{"id": 93, "text": "然而，修法後的選罷新制也叢生新的問題，2018年地方選舉與全國性公投合併辦理造成邊開票、邊投票的亂象", "weak_label": 0, "weak_intensity": 4.0, "gold_label": 0, "gold_intensity": 4.0, "article_id": "5255814", "sent_idx": 45}
+{"id": 94, "text": "然而台灣因為防疫得當，整體經濟逆勢成長，2021年全年經濟成長率為4.5%，遠遠領先全球平均值，也首度超越中国大陆", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 64}
+{"id": 95, "text": "整體計劃包含五大項目：綠能建設、數位建設、水環境建設、軌道建設與城鄉建設", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255814", "sent_idx": 76}
+{"id": 96, "text": "為均衡南北發展，行政院於2019年核定「南部科學園區高雄第二園區」（簡稱「橋頭園區」），預計於高雄市橋頭區開發總面積357頃的科學園區籌備計劃，是全台唯一提供營利事業所得稅抵減15%科學園區，預定2025年完工", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255814", "sent_idx": 97}
+{"id": 97, "text": "民主進步黨長期以來皆反對使用核能發電，蔡政府也反對重啟核四廠，蔡英文更以總統身分親自出席反核大遊行", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5255814", "sent_idx": 102}
+{"id": 98, "text": "蔡政府上任後提出「踏實外交」的方針，旨在以互惠互利的方式建立民主同盟，並擺脫過去金援外交的單向輸出模式", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 115}
+{"id": 99, "text": "於各成員國方面，由於臺灣在COVID-19疫情期間的出色表現以及烏俄戰事後各國擔憂台海爆發戰爭，在國際能見度空間提升的時局下，蔡政府也發揮價值觀外交的精神，與多個歐盟成員國建立或加深雙邊關係", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 137}
+{"id": 100, "text": "索马里兰是位於东非的有限承認國家，處境與臺灣類似，長期為索馬利亞聯邦聲稱擁有主權而無法與他國建立外交關係", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255814", "sent_idx": 143}
+{"id": 101, "text": "許多在兩岸三地發展的演藝人員為此面臨政治表態的窘境，不時有台籍藝人遭到「台獨」的指控，甚至是外籍人士與商業品牌也都遭這股愛國主義熱潮波及", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 156}
+{"id": 102, "text": "2022年初俄羅斯入侵烏克蘭震驚全球，國際輿論開始正視北京對於台海和平的威脅，加之中共二十大后，习近平打破慣例三連任中國最高領導人，個人權力高度集中，國際間認為其於任內武力犯台的可能性遽增", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 169}
+{"id": 103, "text": "銅鑼灣書店事件發生後，陸委會公開質疑北京不遵守「50年不變」的承諾，並提供被害人林榮基政治庇護，隨後亦陸續核發何韻詩、羅冠聰等香港民主派人士的入境簽證，以此強化拒絕一國兩制的正當性", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255814", "sent_idx": 180}
+{"id": 104, "text": "反送中後許多港人選擇移民臺灣，蔡政府雖然表露出歡迎港人暫時來台避難的態度，但在移民政策上卻收緊審查，遲遲不願就《難民法草案》的立法倡議回應", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 191}
+{"id": 105, "text": "為強化通訊作戰能力，蔡政府於2017年成立陸海空三軍之外的第四軍種「資通電軍指揮部」，直屬國防部管理，負責網路戰、資訊戰及電子作戰等任務，並於2018年首度加入「聯電操演」", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 214}
+{"id": 106, "text": "為強化後備戰力，自2022年起國防部後備指揮部與全民防衛動員室合併改制為「國防部全民防衛動員署」，教召將由原本的5～7日改為14日，並建立跨部會合作機制，同時也研擬製作《全民國防手冊》以普及各項防空避難、戰災動員機制等知識，謀求建立「全民防衛」的觀念", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 217}
+{"id": 107, "text": "由於蔡政府任內景氣回升，許多獲利超乎預期，連帶影響稅收狀況，除2020年之外幾乎連年超徵，2021年超徵額度更達到新臺幣4,000億元以上", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 235}
+{"id": 108, "text": "蔡政府上任後透過「前瞻計畫」將多項軌道建設加速核定與執行，其任內完工的項目包括桃園機場捷運、高雄鐵路地下化計畫、南迴鐵路電氣化、淡海輕軌、安坑輕軌、高雄環狀輕軌及臺中捷運綠線", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255814", "sent_idx": 239}
+{"id": 109, "text": "依司改進度追蹤平臺，目前已執行的重要改革成果如下：", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 250}
+{"id": 110, "text": "2016年6月25日，為了能落實週休二日，時任勞動部長郭芳煜提出「一例一休」版的《勞動基準法》修正草案，以提高休息日加班費來降低工時，作為刪除七天國定假日的配套，但卻引起勞團抗議，認為應確保每七日有兩天例假日", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 266}
+{"id": 111, "text": "修正案實施前的過渡期為每週工時40小時加上五天國定假日，使當年工時從2015年的2,103.6小時降低至2,034小時，下降70小時", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 268}
+{"id": 112, "text": "2017年因為勞動基準法新制實施，加班費提高抑制工時但同時刪除七天國定假日，所以工時微升至2,035小時", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255814", "sent_idx": 269}
+{"id": 113, "text": "此外，高中職教育也自2024年2月起全面免除學費", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 297}
+{"id": 114, "text": "2017年，立法院通過修正《國民體育法》，規定單項協會需定期公開財務報表、開放民眾入會，理事會的組成也不得由重大罪犯擔任或由單一家族壟斷把持", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 301}
+{"id": 115, "text": "疫情爆發初期，亚洲及欧洲先後掀起口罩搶購風潮，加之生產線因疫情因素停工，導致口罩嚴重缺貨", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 316}
+{"id": 116, "text": "疫情前，台灣口罩有九成依賴中国大陆進口，疫情爆發後供應鏈立刻出現斷層", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 320}
+{"id": 117, "text": "為使關鍵物資能夠自給自足，經濟部強制徵召工廠投入口罩生產，甚至號令國軍加入口罩產線以提升產能", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255814", "sent_idx": 321}
+{"id": 118, "text": "COVID-19疫情在歷經Alpha、Delta等變種病毒株肆虐後，後期的Omicron病毒重症率及死亡率已大幅降低，加上疫苗問世後各地接種率普遍提高，2021年末世界各國紛紛邁向全面解封，不再執行清零政策，開啟「與病毒共存」的防疫新模式", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 339}
+{"id": 119, "text": "蔡政府也於2022年初宣布放寬邊境管制，並於10月完全解除入境限制，恢復國外旅客免簽證觀光旅遊", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255814", "sent_idx": 340}
+{"id": 120, "text": "12月23日，大批工運團體聚集在行政院大樓門口，原訂的遊行在警方無預警封鎖道路後變調失序，抗議群眾試圖衝撞行政院大門未果，採游擊戰術繞行西門町、臺北車站與中山站一帶並堵住路口，導致當晚台北市區交通癱瘓", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255814", "sent_idx": 348}
+{"id": 121, "text": "事後亦爆發警方將抗議人士載到南港、內湖等地、並於深夜將其「丟包」情事，引發律師抗議警方違法執法", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 349}
+{"id": 122, "text": "不過，在野黨立委要求公布3+11政策的會議紀錄，卻被指揮官陳時中以無該紀錄拒絕，而招致在野陣營的大肆批評", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255814", "sent_idx": 368}
+{"id": 123, "text": "最終，年底執政黨在地方選舉大敗後，時任教育部長葉俊榮宣布「勉予同意」臺大校長人事案，因此又稱為卡管案或拔管事件", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255814", "sent_idx": 376}
+{"id": 124, "text": "針對蔡政府的施政滿意度調查，綜合各家民調機構數據結果，自其就職百日時約為滿意四成、不滿意三成五", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5255814", "sent_idx": 405}
+{"id": 125, "text": "之後隨著各項改革推動，滿意度持續下滑、不滿意度並節節攀升，至一週年時已達滿意三成、不滿意六成", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5255814", "sent_idx": 406}
+{"id": 126, "text": "2024年卸任前夕，蔡英文仍維持五成滿意度，與前二任總統陳水扁、馬英九卸任前民調低落形成強烈對比，最終並成功交棒給同黨籍總統候選人，創下同一政黨執政超過八年的首例", "weak_label": 2, "weak_intensity": 5.0, "gold_label": 2, "gold_intensity": 5.0, "article_id": "5255814", "sent_idx": 412}
+{"id": 127, "text": "机身在撞树后解体，残骸被随之而来的大火摧毁", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255824", "sent_idx": 13}
+{"id": 128, "text": "美軍技術組在戰後檢查橫須賀海軍工廠所生產的40快炮，發現它們裝上了德國萊茵金屬設計的防火帽（Flash suppressor），該設計主要用在Flak 18，為胡椒罐與喇叭式炮口制退器合併運用構型", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255888", "sent_idx": 20}
+{"id": 129, "text": "雖然在技術上充斥著許多毛病，但在1945年陸海軍都各自在生產自己的40快炮", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255888", "sent_idx": 24}
+{"id": 130, "text": "艦載版有部分安裝至上，日軍原計劃供海防艦使用，但在日本戰敗前未有實際裝設型號", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5255888", "sent_idx": 27}
+{"id": 131, "text": "餘下的演化支中，主要分佈東洋界和澳大拉西亞，金斑蛺蝶及幻紫斑蛺蝶更廣泛分佈至歐、非及美洲，幼蟲食較廣", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5255902", "sent_idx": 34}
+{"id": 132, "text": "1Password 是一个由AgileBits公司开发的密码管理软件", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255921", "sent_idx": 0}
+{"id": 133, "text": "在任何一台新设备上使用1Password时，都需要输入正确的1Password用户名、主密码和安全密钥才能够登录", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255921", "sent_idx": 4}
+{"id": 134, "text": "2021 年，1Password 收购了荷兰网络安全公司 SecretHub", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255921", "sent_idx": 14}
+{"id": 135, "text": "它东面毗邻格罗夫纳新月，那里有印度尼西亚大使馆", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255992", "sent_idx": 2}
+{"id": 136, "text": "威尔顿新月得名于第二代威尔顿伯爵，他在这条街的房产建于1825年", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255992", "sent_idx": 5}
+{"id": 137, "text": "在19和20世纪，许多著名的英国政客，大使和公务员在此安家", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5255992", "sent_idx": 6}
+{"id": 138, "text": "George Basevi 设计了许多广场上的房屋", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256007", "sent_idx": 5}
+{"id": 139, "text": "其主校区所在的莫斯科市曾被Livability.com网站评比为全美十大最佳大学城之一", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256015", "sent_idx": 4}
+{"id": 140, "text": "大学校园到莫斯科市市中心步行约五分钟，此外市区内的公交线路全部免费", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256015", "sent_idx": 10}
+{"id": 141, "text": "校园内有10英里（16公里）的机动车道、49英亩（20公顷）的停车场、1.22英里（1.96公里）的自行车道，及一个占地150英亩（61公顷）的18洞高尔夫球场、80英亩（32公顷）的植物园和860英亩（3.5平方公里）的农场", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256015", "sent_idx": 13}
+{"id": 142, "text": "除莫斯科校区外，爱达荷大学还在科达伦、博伊西、特温福尔斯、爱达荷福尔斯等地建有分校区", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256015", "sent_idx": 14}
+{"id": 143, "text": "大学下设10个学院，学科健全", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256015", "sent_idx": 19}
+{"id": 144, "text": "爱达荷大学的科研经费占全州近74%，仅2010年其科研支出就已达到1亿美元", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256015", "sent_idx": 36}
+{"id": 145, "text": "1986年12月12日，当次航班因飞行员失误坠毁，机上82人中，72人遇难", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256062", "sent_idx": 1}
+{"id": 146, "text": "尽管加卫苗不能清除体内已经存在的病毒，仍然推荐HPV阳性患者接种，因为疫苗可以使患者免受其他种类毒株的感染", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256080", "sent_idx": 3}
+{"id": 147, "text": "美国食药监局建议青春期前及无性行为经验的人群接种该疫苗", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256080", "sent_idx": 8}
+{"id": 148, "text": "「」（）在日語中的意思是船行的水道", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256083", "sent_idx": 13}
+{"id": 149, "text": "这次任务将完成水星引力場和磁场地图的绘制，此外它還將研究水星鐵核（占行星半徑的）的特徵，推斷出固態及液態核心的大小", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256083", "sent_idx": 32}
+{"id": 150, "text": "在計劃取消之前，原來的設想是讓水星表面元素通過一根特高頻天線將已存儲的科學數據發送給水星行星軌道器（MPO）或者水星磁層軌道器（MMO）", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256083", "sent_idx": 88}
+{"id": 151, "text": "派翠克·格拉迪（，）是一位蘇格蘭政治人物，他的黨籍是蘇格蘭民族黨", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256119", "sent_idx": 0}
+{"id": 152, "text": "由国家主席向国家勋章和国家荣誉称号获得者授予国家勋章、国家荣誉称号奖章，签发证书", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256122", "sent_idx": 10}
+{"id": 153, "text": "由於佐倉透也的父親擔心他成績不好而在暑假期間請來4位女家庭教師住在家中教導，但是在隔天父親卻離家要到海外出差工作1個月，透也因此開始展開和4位女家庭教師的同居生活", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256129", "sent_idx": 5}
+{"id": 154, "text": "在2010年至2015年，他擔任堪伯諾爾德、基爾塞斯和東柯金蒂洛赫選區選出的國會議員", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256134", "sent_idx": 1}
+{"id": 155, "text": "伊恩·麥肯吉（Iain McKenzie，）是一位蘇格蘭政治人物，他的黨籍是工黨", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256148", "sent_idx": 0}
+{"id": 156, "text": "斯圖爾特·麥克唐納（Stewart McDonald，）是一位蘇格蘭政治人物，他的黨籍是蘇格蘭民族黨", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256156", "sent_idx": 0}
+{"id": 157, "text": "他是一位已經出櫃的同性戀者", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256156", "sent_idx": 2}
+{"id": 158, "text": "2020年9月8日在工党希柏恩·麦克唐纳的协调下，与包括英国保守党外交事务委员会主席托马斯·图根达特、自由民主党领袖爱德·戴维，以及、苏格兰民族党和威尔士党在内的130多名议员给中国驻英大使刘晓明写信，联名谴责中国政府针对新疆维吾尔穆斯林的行为", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256156", "sent_idx": 4}
+{"id": 159, "text": "本路線原為9路，2022年7月1日配合幹線公車通車，路線改為500路，為", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256200", "sent_idx": 1}
+{"id": 160, "text": "各组下设若干小项，分别为：", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256219", "sent_idx": 8}
+{"id": 161, "text": "此屬在Ackery et al. (1995)視作矩蛺蝶屬的異名並將物種歸入該屬，然而Wahlberg et al. (2005)指出基於分子數據\"Protogoniomorpha\"顯然是獨立一屬，另外曾在此屬中的藍褐矩蛺蝶、藍矩蛺蝶今歸入眼蛺蝶屬", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256221", "sent_idx": 2}
+{"id": 162, "text": "賽事成立於2008年，參賽球隊為上一屆阿聯酋阿拉伯海灣聯賽冠軍對上一屆阿聯酋總統盃冠軍", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256238", "sent_idx": 1}
+{"id": 163, "text": "加文·紐蘭斯（，）是一位蘇格蘭政治人物，他的黨籍是蘇格蘭民族黨", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256256", "sent_idx": 0}
+{"id": 164, "text": "他在2004年加入英國獨立黨", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256259", "sent_idx": 2}
+{"id": 165, "text": "安德魯·威廉·黑斯蒂（，）是一位澳洲政治人物，政治立場為偏保守派的澳洲自由黨", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256265", "sent_idx": 0}
+{"id": 166, "text": "他曾擔任空军特别部队上尉", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256265", "sent_idx": 2}
+{"id": 167, "text": "現代的處理器甚至可以不用按照順序做某些動作，也就是平行計算", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256274", "sent_idx": 4}
+{"id": 168, "text": "）是一位澳洲政治人物，他的黨籍是澳洲自由黨", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256284", "sent_idx": 1}
+{"id": 169, "text": "凱文·霍甘（Kevin Hogan ，）是一位澳洲政治人物，他的黨籍是澳洲國家黨", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256291", "sent_idx": 0}
+{"id": 170, "text": "自2013年開始，他是巴斯選區選出的澳大利亞眾議院的議員", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256301", "sent_idx": 1}
+{"id": 171, "text": "在上述的範例，文件向量包含term頻率", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256311", "sent_idx": 28}
+{"id": 172, "text": "分類一個郵件訊息，一個貝氏垃圾郵件分類假設訊息是一堆字並且隨機倒在兩堆袋子其中一個袋子裡，之後使用貝氏機率去決定哪個「袋子」（「垃圾郵件袋子」還是「正常郵件袋子」）是較有可能的", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256311", "sent_idx": 32}
+{"id": 173, "text": "數十年來，此基礎設計被廣泛應用於導通電流至旋轉裝置的技術", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256316", "sent_idx": 5}
+{"id": 174, "text": "而次級代謝產物則不會接參與那些過程，但它們在生理功能上具有重要的意義", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256317", "sent_idx": 4}
+{"id": 175, "text": "放線菌素就是一種次級代謝產物，它們是從一級代謝產物的色胺酸轉變而來的，但不是所有的抗生素都會把一級代謝產物當前體來使用", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256317", "sent_idx": 6}
+{"id": 176, "text": "在代謝途徑中，醣類中的葡萄糖和果糖就屬於代謝產物", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256317", "sent_idx": 7}
+{"id": 177, "text": "在踏入政壇之前，他在澳大利亞電信工作", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256326", "sent_idx": 2}
+{"id": 178, "text": "2017年11月11日，他因擁有英國國籍而辭去議員職務", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256329", "sent_idx": 3}
+{"id": 179, "text": "他在放棄英國國籍後參加12月16日舉行的本尼朗選區補選並勝出，成功重返國會", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5256329", "sent_idx": 4}
+{"id": 180, "text": "1913年在第一届华北运动会上获得了跳高、跳远、铅球、赛跑等项优胜，为个人总分第一，也帮助清华获得团体总分第一", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256347", "sent_idx": 5}
+{"id": 181, "text": "毕业后，任职于明尼苏达州希宾市的奥利弗采矿公司（）", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256347", "sent_idx": 12}
+{"id": 182, "text": "自2010年開始，他是麥克亞瑟選區選出的澳大利亞眾議院的議員", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256377", "sent_idx": 1}
+{"id": 183, "text": "在踏入政壇之前，他曾是一名警察", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256377", "sent_idx": 2}
+{"id": 184, "text": "曾任澳大利亚副总理及澳大利亚国家党党首", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256380", "sent_idx": 3}
+{"id": 185, "text": "羅伯·米徹爾（Rob Mitchell ，）是一位澳洲政治人物，他的黨籍是澳洲工黨", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256384", "sent_idx": 0}
+{"id": 186, "text": "）是一位澳洲政治人物，他的黨籍是澳洲自由黨", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256387", "sent_idx": 1}
+{"id": 187, "text": "自2010年開始，他是阿斯頓選區選出的澳大利亞眾議院的議員", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256387", "sent_idx": 2}
+{"id": 188, "text": "斯提夫·埃朗斯（Steve Irons，）是一位澳洲政治人物，他的黨籍是澳洲自由黨", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256403", "sent_idx": 0}
+{"id": 189, "text": "自2007年開始，他是帕克斯選區選出的澳大利亞眾議院的議員", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256414", "sent_idx": 1}
+{"id": 190, "text": "马克·巴特勒 （Mark Butler，）是一位澳洲政治人物，他的黨籍是澳洲工黨", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256424", "sent_idx": 0}
+{"id": 191, "text": "保羅·弗萊徹（，）是一位澳大利亚政治人物，他的黨籍是澳大利亚自由党", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256425", "sent_idx": 0}
+{"id": 192, "text": "改動經同黨前總理托尼·阿博特和約翰·霍華德給予意見而制定", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256431", "sent_idx": 19}
+{"id": 193, "text": "再加上對手工黨早於2013年制定類似的規則，今後澳洲要再出現「逼宮」可謂十分難，以保障由民眾，而非數十位執政黨議員支持的總理領導國家", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5256431", "sent_idx": 20}
+{"id": 194, "text": "2019年4月11日，经莫里森提议，总督解散澳洲联邦參、眾兩院，並將聯邦大選的日期定於2019年5月18日", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256431", "sent_idx": 21}
+{"id": 195, "text": "这结束了自由党-国家党联盟本次长达8年余、历经3次选举考验的执政生涯，莫里森亦声明其将不再担任自由党领袖职务", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256431", "sent_idx": 30}
+{"id": 196, "text": "卸任总理后，莫里森继续担任澳大利亚国会议员，直至2024年2月底辞职卸任", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256431", "sent_idx": 33}
+{"id": 197, "text": "莫里森的外祖父在紐西蘭出生，获罪后流放至澳大利亚，祖母是已故的澳洲女詩人Mary Gilmore的姪女，莫里森的父親曾經在警隊擔任要職達十六年之久", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256431", "sent_idx": 54}
+{"id": 198, "text": "自2007年至2016年期間，他是科文選區選出的澳大利亞眾議院的議員", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256442", "sent_idx": 1}
+{"id": 199, "text": "自2007年到2023年，他是法登選區選出的澳大利亞眾議院的議員", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256446", "sent_idx": 1}
+{"id": 200, "text": "自2007年開始，他是巴拉斯蘭選區選出的澳大利亞眾議院的議員", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256448", "sent_idx": 3}
+{"id": 201, "text": "王之麟（），字汝貞，號雲峰，直隶苏州府常熟县人，出生于无锡县，明朝官员", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256453", "sent_idx": 0}
+{"id": 202, "text": "他曾經是新南威爾斯立法局的議員", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256459", "sent_idx": 2}
+{"id": 203, "text": "在2004年至2010年和自2013年開始，他是拉籌伯選區選出的澳大利亞眾議院的議員", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256479", "sent_idx": 1}
+{"id": 204, "text": "自1999年開始，他是霍爾特選區選出的澳大利亞眾議院的議員", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256486", "sent_idx": 1}
+{"id": 205, "text": "）是一位澳洲政治人物，他的黨籍是澳洲工黨", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256499", "sent_idx": 1}
+{"id": 206, "text": "1996年至2016年，他是鄧克利選區選出的澳大利亞眾議院的議員", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256552", "sent_idx": 1}
+{"id": 207, "text": "在Channel F前发行的第一世代游戏机都采用了如同街机一样将游戏直接内置在游戏机自身当中，而非将游戏存进外部存储介质的做法，这种做法导致它们也只能和街机一样单独游玩一款游戏，而Channel F开创性的采用了ROM卡带作为外部存储介质存储游戏，这意味着首次能有不同的游戏在同一款游戏机上运行，Channel F搭载了仙童半导体当时最新的8位微处理器仙童3850作为中央处理器，带有2KB的VRAM，其理论最大可以向电视输出128 × 64分辨率的画面", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256565", "sent_idx": 1}
+{"id": 208, "text": "微处理器和可更换游戏卡带两个特点后来成为第二世代游戏机的普遍特性", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256565", "sent_idx": 3}
+{"id": 209, "text": "Channel F最初由Alpex计算机公司所开发，这家公司起初的业务是与必能宝公司合作开发电子收银机，但由于不敌市场的激烈竞争，这项合作终止于1973年底，Alpex不得不寻求转型，随即决定进入新兴的电子游戏市场", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256565", "sent_idx": 4}
+{"id": 210, "text": "）是一位澳洲政治人物，他的黨籍是澳洲工黨", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256567", "sent_idx": 1}
+{"id": 211, "text": "馬爾·布拉夫（英語：Mal Brough，）是一位澳洲政治人物，他的黨籍是澳洲自由黨", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256579", "sent_idx": 0}
+{"id": 212, "text": "在2016年7月4日，港超聯球會南華於開操時宣佈梁諾恆與其哥哥梁冠聰加盟，梁諾恆於7月30日主場迎戰意甲冠軍祖雲達斯的AET國際挑戰盃，在半場後備入替，首度代表南華上陣，結果南華以 1–2 落敗", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256580", "sent_idx": 10}
+{"id": 213, "text": "2020年5月1日，東網報道梁諾恆將與徐宏傑交換東家，加盟梅州客家", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256580", "sent_idx": 23}
+{"id": 214, "text": "2018年10月16日，在作客1–1賽和印尼的國際友誼賽，梁諾恆於83分鐘後備入替，首度代表香港在國際A級賽上陣", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256580", "sent_idx": 33}
+{"id": 215, "text": "此分類的初次物種形成約為3000-4000萬年前，是始新世至漸新世時期", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256581", "sent_idx": 1}
+{"id": 216, "text": "約翰·福克納（John Faulkner，）是一位澳洲政治人物，他的黨籍是澳洲工黨", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256586", "sent_idx": 0}
+{"id": 217, "text": "2016年5月7日，米德斯堡以1-1平布萊頓後以得失球差獲得英冠聯賽亞軍，時隔7年後升入英超聯賽", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5256587", "sent_idx": 9}
+{"id": 218, "text": "自2001年至2019年，他是代表北領地的澳大利亞參議院議員之一", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256589", "sent_idx": 2}
+{"id": 219, "text": "自2002年開始，他是代表西澳洲的澳大利亞參議院議員之一", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256601", "sent_idx": 1}
+{"id": 220, "text": "2015年開始，他擔任澳洲貿易和投資部長及觀光和國際教育部長等職務，現任體育部及老年部部長", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256604", "sent_idx": 3}
+{"id": 221, "text": "自2005年開始擔任澳大利亞參議院塔斯馬尼亞州議員之一，後任澳洲參議院議長", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256616", "sent_idx": 2}
+{"id": 222, "text": "加州大学洛杉矶分校对来自阿波罗计划12、15和17号的岩石的最新分析研究表明，忒伊亚不是與地球擦撞，而是與地球正面碰撞", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256618", "sent_idx": 3}
+{"id": 223, "text": "它在此軌道不斷的茁壯，形成與火星差不多的大小", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256618", "sent_idx": 10}
+{"id": 224, "text": "他畢業於塔斯馬尼亞大學和澳洲海事學院", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256624", "sent_idx": 2}
+{"id": 225, "text": "1966年，8歲小學2年級的鹽屋翼與哥哥一起加入向日葵劇團", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256628", "sent_idx": 13}
+{"id": 226, "text": "那時候，他會讓媽媽帶他去錄音室，把台詞背下來再錄音", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256628", "sent_idx": 17}
+{"id": 227, "text": "他是的所屬成員中年紀最小的", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256628", "sent_idx": 25}
+{"id": 228, "text": "從畢業後，在舞台上也很活躍", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256628", "sent_idx": 26}
+{"id": 229, "text": "然而，他表示自己並沒有「在人前做演講」或「成為專業人士」的願望", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256628", "sent_idx": 31}
+{"id": 230, "text": "高中時期迷上了吉他，但還是放棄了，他所屬的廣播社也半途而廢", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256628", "sent_idx": 32}
+{"id": 231, "text": "在《科學小飛俠》裡，他在全套系列一直為「阿丁」獻聲", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256628", "sent_idx": 35}
+{"id": 232, "text": "1984年1月22日，他在目黑慈幼會教堂結婚", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256628", "sent_idx": 38}
+{"id": 233, "text": "2017年1月9日，他在朝日電視台播放的節目《200位人氣聲優認真票選", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256628", "sent_idx": 45}
+{"id": 234, "text": "喜歡的一句話「沒有青春的旅程就沒有人生的故事」", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5256628", "sent_idx": 55}
+{"id": 235, "text": "是在中學3年級的時候變化", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256628", "sent_idx": 60}
+{"id": 236, "text": "浦上要求的是，「既然是科幻作品，那麼像東東這樣的人不可能存在於現實生活中，但我希望你發揮你的想像力，在表演時真正感受到東東的感覺」", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256628", "sent_idx": 71}
+{"id": 237, "text": "1904年起，上海租界的外侨团体间便开始举办各类体育比赛，并冠以“万国”之名，包括足球、网球、越野、竞走等比赛", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256636", "sent_idx": 2}
+{"id": 238, "text": "在2007年的一次訪談中，出崎統談到杉野的才華時說道「杉野昭夫的神奇之處在於，他畫的一切都栩栩如生", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256654", "sent_idx": 5}
+{"id": 239, "text": "1970年的《明日之丈》，導演出崎、作畫監督杉野（與金山明博、荒木伸吾共同）的陣容徹底實現", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256654", "sent_idx": 32}
+{"id": 240, "text": "從1980年代後期到1991年，他參與了許多與海外公司的合作項目，自1993年起，他開始專注於手塚製作公司的作品", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256654", "sent_idx": 41}
+{"id": 241, "text": "直接擊中機身的右邊機翼，令機體嚴重受損後被迫", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256656", "sent_idx": 4}
+{"id": 242, "text": "1978年3月，史密斯和非激進民族主義團體的領導人埃布爾·穆佐雷瓦主教、纳达巴尼基·西索尔牧師和簽定了一條後來被稱為「」的條約，並組成一個由黑人和白人共同組成的臨時政府", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256656", "sent_idx": 35}
+{"id": 243, "text": "1979年6月，該國重組為津巴布韋羅德西亞，為了成就一個，非民盟和非人盟被獲邀參與大選，但他們拒絕邀請", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256656", "sent_idx": 36}
+{"id": 244, "text": "該航班於1978年9月3日", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256656", "sent_idx": 67}
+{"id": 245, "text": "右邊的二號引擎幾乎在同一時間內失靈，令胡德只剩下左邊的兩個引擎", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256656", "sent_idx": 80}
+{"id": 246, "text": "希爾和漢森夫婦同樣也開始逃跑，他們在荒忙間向叛軍暴露了自己的位置，但成功藏身在一道山嶺的後面", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5256656", "sent_idx": 104}
+{"id": 247, "text": "西方版以英语重新录制了声乐和部分语音提示，声乐演唱者有原椰果少女組", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256661", "sent_idx": 15}
+{"id": 248, "text": "欧洲版连同歌曲再内，完整翻译为西班牙语、英语、法语、德语和意大利语", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256661", "sent_idx": 19}
+{"id": 249, "text": "他的父親是前工黨黨魁尼尔·基诺克", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256668", "sent_idx": 2}
+{"id": 250, "text": "为美国华纳兄弟在日本的旗下公司", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256676", "sent_idx": 1}
+{"id": 251, "text": "其下属业务部门包括：电影制作和发行部门“华纳兄弟电影”、家庭软件和数字内容部门“华纳兄弟家庭娱乐”（原“华纳家庭视频和数字发行部”）、电视节目及视频发行部门“华纳兄弟电视公司”和角色产品授权部门“华纳兄弟消费产品”", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256676", "sent_idx": 2}
+{"id": 252, "text": "但在两年后的2004年，随着时代华纳美国（现华纳媒体）的音乐部门被剥离，该公司音乐软件部门被分离为日本華納音樂有限公司", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256676", "sent_idx": 6}
+{"id": 253, "text": "2016年4月1日，通过更改名称和公司类型，日本华纳娱乐有限公司改为了日本华纳兄弟合同会社", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256676", "sent_idx": 13}
+{"id": 254, "text": "第一次世界大戰終結，西伯利亞出兵中止，华盛顿軍縮會議後因舊式戰艦廢棄而解散", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256693", "sent_idx": 23}
+{"id": 255, "text": "四代（1932年2月2日新編～1939年11月15日改名第一遣支艦隊）.", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256693", "sent_idx": 26}
+{"id": 256, "text": "增援部隊包括「上海特別陸戰隊」", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256693", "sent_idx": 28}
+{"id": 257, "text": "其後、第4航空戰隊完成了", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256693", "sent_idx": 48}
+{"id": 258, "text": "1957年5月25日，坎貝爾在英國西約克郡基斯利出生，父親是蘇格蘭獸醫唐納·坎貝爾(Donald Campbell)，母親是伊麗莎白", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256718", "sent_idx": 3}
+{"id": 259, "text": "2006年夏季，网站运营者宣布“休假”，网站暂时关闭，同年圣诞节恢复上线", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256723", "sent_idx": 8}
+{"id": 260, "text": "2016年，网站开始不再更新内容，但其社交平台仍在不定时更新视频", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256723", "sent_idx": 11}
+{"id": 261, "text": "TVARK於2019年11月7日宣布，TVARK将於2020年1月19日重新上线", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256723", "sent_idx": 16}
+{"id": 262, "text": "视频提供者需事先与网站管理员联系，然后将录有视频片段的录像带、DVD、DV等以邮寄的方式发给网站", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256723", "sent_idx": 19}
+{"id": 263, "text": "）是一位威爾斯政治人物，出生于威尔士的，英國工黨党员", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256740", "sent_idx": 3}
+{"id": 264, "text": "1991年，認為同性戀與司祭並不能兼容，所以決定離開神職事務", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256743", "sent_idx": 9}
+{"id": 265, "text": "他自2010年開始擔任英國下議院議員，代表龐特浦里德選區", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256745", "sent_idx": 2}
+{"id": 266, "text": "(若嘉賓獲得星星，則轉送給固定成員)", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5256767", "sent_idx": 10}
+{"id": 267, "text": "然而，1998年10月，Netscape決定放棄原有的排版引擎，轉而使用NGLayout，並停止Mariner的開發工作", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256770", "sent_idx": 6}
+{"id": 268, "text": "今存《稗海》本、《类说》本、 《说郛》本、《唐人说荟》本等", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256771", "sent_idx": 13}
+{"id": 269, "text": "自2015年開始，他擔任布雷肯和拉德諾郡選區選出的英國下議院議員，至2019年在對他罷免選舉觸發的補選中爭取連任失敗，失去議席", "weak_label": 0, "weak_intensity": 4.0, "gold_label": 0, "gold_intensity": 4.0, "article_id": "5256776", "sent_idx": 1}
+{"id": 270, "text": "湯姆·布雷克（Tom Brake，）是一位英格蘭政治人物，他的黨籍是自由民主黨", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256789", "sent_idx": 0}
+{"id": 271, "text": "雖是設有ATO、ATC等控制裝置的無人運行系統，但在天候極度不佳時仍有機會配置司機", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256820", "sent_idx": 7}
+{"id": 272, "text": "父馮一麟，母馬氏，继母劉氏", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256821", "sent_idx": 11}
+{"id": 273, "text": "三公因灾异遭到免职，从徐防开始", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256840", "sent_idx": 14}
+{"id": 274, "text": "在1997年至2010年，他擔任波普拉和萊姆豪斯選區選出的英國下議院議員", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256848", "sent_idx": 1}
+{"id": 275, "text": "当电子在轨道之间跃迁时，电子可以发射或吸收光，光的波长取决于不同轨道之间的能量差", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256849", "sent_idx": 28}
+{"id": 276, "text": "\"原子物理\"通常被认为与核动力或核武器有关，这是对两个近义词“原子的”(atomic)和“原子核的”(nuclear)的概念混淆所致", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256849", "sent_idx": 36}
+{"id": 277, "text": "而在核物理的研究中——通常只考虑原子核及核子的演变", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256849", "sent_idx": 38}
+{"id": 278, "text": "这些转动或振动过程也是量子化的，它们存在分立的能级", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256849", "sent_idx": 47}
+{"id": 279, "text": "通常人们使用“原子物理学”来指代广义的原子分子与光物理学", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256849", "sent_idx": 52}
+{"id": 280, "text": "光物理学的研究对于其他研究领域也提供了很好的理论和实验支持，如孤立原子对于超短的强电磁场的非线性响应，原子和共振腔在强场下的相互作用，以及电磁场的量子性质", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5256849", "sent_idx": 63}
+{"id": 281, "text": "光物理学的研究的重点在于超快、超短的光学及相关技术", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256849", "sent_idx": 65}
+{"id": 282, "text": "如果电子吸收的能量小于结合能，它将跃迁到一个激发态或一个", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256849", "sent_idx": 97}
+{"id": 283, "text": "这就是俄歇效应，在该跃迁过程中并不会产生光子", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256849", "sent_idx": 101}
+{"id": 284, "text": "史提夫·里德（，），英格蘭政治人物，是工黨黨員", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256860", "sent_idx": 0}
+{"id": 285, "text": "汉殇帝延平元年（106年）六月接替陈宠任司空，八月，汉殇帝驾崩，在位只有221天（106年2月13日—9月21日），年龄不足一周岁", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256873", "sent_idx": 2}
+{"id": 286, "text": "），英国工党籍政治人物和御用大律師，現任英國首相（第58任）及工黨黨魁", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256875", "sent_idx": 3}
+{"id": 287, "text": "施紀賢自2015年起擔任霍本和聖潘克拉斯選區的國會議員，由此步入政壇", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256875", "sent_idx": 4}
+{"id": 288, "text": "}-期間，他處理了一系列重大案件，包括史蒂芬·勞倫斯謀殺案及2011年英國騷亂", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256875", "sent_idx": 20}
+{"id": 289, "text": "施紀賢于1962年9月2日出生于伦敦薩瑟克，在萨里郡的奥克斯特德长大", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256875", "sent_idx": 30}
+{"id": 290, "text": "他曾担任北爱尔兰警察委员会和警察局长协会的人权顾问，并于2002年至2008年期间担任外交和联邦事务部死刑咨询小组成员", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256875", "sent_idx": 53}
+{"id": 291, "text": "同年，施紀賢宣布改进刑事司法系统，以改善残割女性生殖器相关案件之處理，这类案件当时从未被成功起诉", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5256875", "sent_idx": 70}
+{"id": 292, "text": "於2014年，在國際法院的中，施紀賢作為律師團隊的一員，代表克羅地亞一方出庭", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256875", "sent_idx": 75}
+{"id": 293, "text": "在党魁竞选期间，施紀賢支持安迪·伯纳姆", "weak_label": 2, "weak_intensity": 4.0, "gold_label": 2, "gold_intensity": 4.0, "article_id": "5256875", "sent_idx": 80}
+{"id": 294, "text": "2016年12月6日，首相特蕾莎·梅公布脱欧计划，一些人认为这是施紀賢的胜利", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256875", "sent_idx": 85}
+{"id": 295, "text": "他在就职演说中表示自己将「跳出黨派政治」，并将「为了国家利益」与約翰遜政府合作", "weak_label": 0, "weak_intensity": 3.0, "gold_label": 0, "gold_intensity": 3.0, "article_id": "5256875", "sent_idx": 92}
+{"id": 296, "text": "后来，在「派對門」丑闻发生后，施紀賢就政府對疫情的回應提出了更多批评", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256875", "sent_idx": 93}
+{"id": 297, "text": "2024年5月，時任英國首相里希·苏纳克宣布解散國會，並在7月4日時舉行選舉", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256875", "sent_idx": 98}
+{"id": 298, "text": "在選舉中，工黨大勝，施凱爾確定成為下任首相", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256875", "sent_idx": 100}
+{"id": 299, "text": "作為下議院多數黨黨魁，施紀賢于2024年7月5日被查爾斯三世任命为首相，成为戈登·布朗之后的首位工党首相，也是繼托尼·布莱尔之后首位在大选中获胜的工党首相", "weak_label": 2, "weak_intensity": 3.0, "gold_label": 2, "gold_intensity": 3.0, "article_id": "5256875", "sent_idx": 103}
+{"id": 300, "text": "新内阁于7月6日举行首次会议", "weak_label": 1, "weak_intensity": 2.0, "gold_label": 1, "gold_intensity": 2.0, "article_id": "5256875", "sent_idx": 108}

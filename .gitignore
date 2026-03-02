@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Data and artifacts
+data/extracted/
+data/zhwiki-latest-pages-articles-multistream.xml.bz2
+data/processed_unused/
+artifacts/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+
+# Backup files
+*~
+
+# Sensitive
+credentials.ini
+*.pem
