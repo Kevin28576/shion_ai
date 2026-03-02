@@ -40,7 +40,7 @@ shion_ai/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<username>/shion_ai.git
+   git clone https://github.com/Kevin28576/shion_ai.git
    cd shion_ai
    ```
 2. Create a virtual environment and install dependencies:
